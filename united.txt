@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 전체 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.01.2
+! Version: 26.12.02.1
 
 !! Merged rules
 
@@ -30,6 +30,8 @@
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/248403
+@@||tourism.visitorlando.com^$domain=visitorlando.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/248544
 @@||g.alicdn.com/AWSC/et/$domain=qianwen.com
 ! https://x.com/KonoTsuranori/status/2126243309400342533
@@ -7549,6 +7551,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1)  { remove: true; }
 !+ NOT_OPTIMIZED
 /.well-known/private-click-measurement
 !
+/wp-json/mc-jtt/v1/o|
 /api/viewcontent.php?
 /.well-known/shopify/fec/produce
 /e/*^ip=*^beacon=
@@ -9891,6 +9894,11 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||otel-collector.lo.lenta.tech^
+friday.kodansha.co.jp###main-contents > section[class$="_recommended"]
+||gayxnow.com/player/stats/?embed=
+||gayxnow.com/static/js/vxg-cwv-rum.js
+||polybuzz.ai/api/point/report/v2|
 ||epicentrk.ua/0tcl/
 ||api.tally.so/forms/*/events|
 ||tally.so/api/forms/*/events|
@@ -27048,6 +27056,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||cdn.dfsdk.com^
 ||cdn.drda.io/scripts/analytics/
 ||cdn.fonts.net/t/1.css?
+||cdn.gff.network/rum.js
 ||cdn.lr-hv-in.com/logger.min.js
 ||cdn.ltba.io^
 ||cdn.one.store/xdomain_cookie.html
