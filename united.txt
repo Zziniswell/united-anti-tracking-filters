@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 전체 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.01.1
+! Version: 26.12.01.2
 
 !! Merged rules
 
@@ -9891,6 +9891,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||epicentrk.ua/0tcl/
 ||api.tally.so/forms/*/events|
 ||tally.so/api/forms/*/events|
 ||static.newsbreak.com/business/tracking/nbpixel.js
@@ -9903,6 +9904,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 ||busbud.com/metrics/
 ||shiftdelete.net/api/olay|
 ||html5.gamedistribution.com/*/gameanalytics.js
+||webtoonguide.com/ko/api-v2/tracking/$xmlhttprequest
 ||pexels.com/*/vendor/snowplow
 ||r34tube.com/clk/c|
 ||wispbyte.com/client/api/analytics/
