@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 전체 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.02.1
+! Version: 26.12.02.2
 
 !! Merged rules
 
@@ -6096,6 +6096,8 @@ $cookie=bf_visit
 ! Bad:  ||monerominer.rocks^$third-party (should be in adservers.txt)
 !
 !
+! stuff.co.nz
+||stuff.co.nz^$cookie=deviceuuid
 ! theedgesingapore.com
 ||theedgesingapore.com^$cookie=frontend_id
 ||theedgesingapore.com^$cookie=fb_event_id
@@ -9894,6 +9896,12 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||southwindairlines.com/*/App.DTO.Telemetry.
+||edreams.com.tr/marketing-channel/v*/track|
+||edreams.com.tr/frontend-home/service/jslogger/log|
+||imeicheck.com/front/js/analytics-core.min.js
+||stuff.co.nz/otel/
+||backend.alia-prod.com/launcher/events/
 ||otel-collector.lo.lenta.tech^
 friday.kodansha.co.jp###main-contents > section[class$="_recommended"]
 ||gayxnow.com/player/stats/?embed=
@@ -18618,6 +18626,7 @@ analytics-*.aasaam.com
 /CofinaHits.js
 /cogi-etracker.js
 /cohesion-latest.min.js
+/cohesion-tpo.min.js
 /cohesion/xs2.html
 /coinhive.min.js
 /coinimp-cache/*
@@ -27063,6 +27072,8 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||cdn.polarbyte.com^
 ||cdn.prod.euid.eu^
 ||cdn.ravm.tv^
+||cdn.rvohealth.com/cohesion/
+||cdn.rvohealth.com/preamp/api/v1/decisions
 ||cdn.seonintelligence.com^
 ||cdn.signalfx.com/o11y-gdi-rum/
 ||cdn.skypack.dev/uuid
@@ -28295,6 +28306,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||native-ads-events-api2.c4s-rd.services^
 ||navattic.com/api/events/
 ||naver.net/wcslog.js
+||navi.rvohealth.com/rum?
 ||navlink.com/__utmala.js
 ||nbcudigitaladops.com/hosted/housepix.gif
 ||nbcudigitaladops.com/hosted/util/geo_data.js
@@ -28867,6 +28879,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||sitebooster.com/sb/wix/p?$third-party
 ||sitecorecloud.io/v1/events/
 ||sitefinity.com/collect/
+||siteintercept.qualtrics.com/WRSiteInterceptEngine/Targeting.php
 ||sitescdn.net/ytag/ytag.min.js
 ||skeepers.io/data/collect
 ||skypack.dev/@amplitude/
