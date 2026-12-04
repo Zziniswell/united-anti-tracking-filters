@@ -4,9 +4,9 @@
 # License: GPL 3.0
 
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
-! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 전체 차단 규칙을 제외했습니다.
+! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.05.1
+! Version: 26.12.05.2
 
 !! Merged rules
 
@@ -9886,6 +9886,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||french-stream.net/hists/
 ||ads.x5media.ru/api/v*/pixel/
 ||online-serial.com/stat|
 ||online-serial.com/events|
@@ -16248,6 +16249,9 @@ adguard.info,adguard.com,adguard.app##.hello_from_adguard_ext
 adguard.info,adguard.com,adguard.app#$#.hello_from_adguard_advanced_protection_ios { display: none !important; }
 !
 
+
+##body
+
 ||direct-specific.com
 ||ad-host-backup-*.aliyuncs.com^
 ||st-n.ads*-adnow.com^
@@ -19822,7 +19826,6 @@ analytics-*.aasaam.com
 /pixel/view?
 /pixel/visit?
 /pixel2.gif?
-/pixel?clientId=
 /pixel?tag=
 /pixel_identifier.js
 /pixel_iframe.php
