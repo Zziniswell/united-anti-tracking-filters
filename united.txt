@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.07.3
+! Version: 26.12.08.1
 
 !! Merged rules
 
@@ -8339,6 +8339,7 @@ _tracking.php?b=
 !
 ! NOTE: Specific apps
 !
+||matk.temu.com^
 ||web.facebook.com^$app=com.teslacoilsw.launcher
 ||tracking.ibotta-classic.ipn-ops.net^$app=com.ibotta.android
 ||firebaselogging-pa.googleapis.com^$app=com.sampleapp
@@ -8493,6 +8494,7 @@ dlsdk.appsflyer.com^
 !
 ! NOTE: Regular rules
 !
+||beacon.logging.zozo.com^
 ||model-api.learnings.ai^
 ||appmetrica.sovcombank.ru^
 ||pp3-sdkdata-v2.profilepassport.jp^
@@ -21468,6 +21470,7 @@ _WebVitalsReporter_
 /tracking.srv2.de/op/*$image
 /tracking/email.php
 /trcksp.
+/us.list-manage.com^*?e=*&c2id=$image
 /use1-track.atlassian.com/*
 /wf/open?upn=$image
 /wizrocketmail.net/r?$image
@@ -21900,7 +21903,6 @@ omni.soundestlink.com$image
 ||change.org/api-proxy/-/et
 ||change.org/api-proxy/-/event_tracker
 ||channel.io/front/v*/channels/*/events
-||character.ai/scripts/googlefc-config.js
 ||chartkidmatt.com/nectar_analytics
 ||chartkidmatt.com/page_view
 ||chase.com/apps/services/clientBeacon.html
@@ -34510,7 +34512,6 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||sodoit.com^$third-party
 ||soflopxl.com^$third-party
 ||softonic-analytics.net^$third-party
-||sojern.com^$third-party
 ||soko.ai^$third-party
 ||sokrati.com^$third-party
 ||sol-data.com^$third-party
