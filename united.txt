@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.08.3
+! Version: 26.12.09.1
 
 !! Merged rules
 
@@ -8494,7 +8494,7 @@ dlsdk.appsflyer.com^
 !
 ! NOTE: Regular rules
 !
-||beacon.logging.zozo.com^
+||logging.zozo.com^
 ||model-api.learnings.ai^
 ||appmetrica.sovcombank.ru^
 ||pp3-sdkdata-v2.profilepassport.jp^
@@ -9891,6 +9891,8 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||mmopixel.com/fuiy/
+||atlassian.net/gateway/api/telemetry|
 ||eyebuydirect.com/conversion/log?
 ||soundcore.com/metrics?
 ||ldplayer.net/api/visitor-signal|
@@ -20200,6 +20202,7 @@ analytics-*.aasaam.com
 /showcounter.php
 /showhits.php?
 /shreddit/perfMetrics
+/sig/1?domain=
 /silveregg/js/cookie_lib.js
 /simple_reach.js
 /simtracker.min.js
@@ -26821,6 +26824,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||api.sided.co/embed/updateSession
 ||api.sovendus.com/js/landing.js
 ||api.tally.so/forms/*/events
+||api.trackship.shipengine.com^
 ||api.transtore.app/api/v2/storefront/tracking
 ||api.usestoryteller.com/api/app/activity/recordActivity?
 ||api.useunloq.com/event_management/
@@ -30801,6 +30805,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||cs.nakanohito.jp^
 ||cv-tracker.stanby.com^
 ||delivery.satr.jp/event/
+||dm.slim01.jp^
 ||docomo.ne.jp/scripts/retargeting/retargeting.js
 ||estore.jp/beacon/
 ||ev.tpocdm.com^
