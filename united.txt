@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.08.2
+! Version: 26.12.08.3
 
 !! Merged rules
 
@@ -9891,6 +9891,8 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||eyebuydirect.com/conversion/log?
+||soundcore.com/metrics?
 ||ldplayer.net/api/visitor-signal|
 ||subsplease.org/analytics
 ||french-stream.net/hists/
@@ -16481,6 +16483,7 @@ vkcdnservice.appspot.com^
 ||events.*.oci.oraclecloud.com^
 ||logging.*.oci.oraclecloud.com^
 ||telemetry.*.oci.oraclecloud.com^
+||analytics.chophim.
 ||analytics.dulo.
 ||cnt.iceporn.
 ||sw.vidmoly.
@@ -29522,6 +29525,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||uct.service.usercentrics.eu^
 ||ufe.helixo.co/scripts/sdk.min.js
 ||uhit.eu/id/$third-party
+||uhoh.etke.cc^
 ||uid.mediacorp.sg^
 ||uilogging.tcdevops.com^
 ||uim.tifbs.net^
