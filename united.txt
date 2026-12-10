@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.10.2
+! Version: 26.12.11.1
 
 !! Merged rules
 
@@ -30,6 +30,10 @@
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249280
+nbcsports.com#%#//scriptlet('set-constant', 'mParticle.Identity.getCurrentUser', 'noopFunc')
+!+ PLATFORM(ios, ext_safari, ext_android_cb)
+@@||jssdkcdns.mparticle.com/js/*/mparticle.js$domain=nbcsports.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249050
 @@||cdn.shopify.com/oxygen-v*/assets/clarity-*.js$domain=westwing.co.uk|westwing.com.br|westwing.cz|westwing.de|westwing.es|westwing.fr|westwing.it|westwing.nl|westwing.sk
 ! slides broken
@@ -9893,6 +9897,9 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||electroverse.com/view/speed-insights/script.js
+||electroverse.com/*/script.js
+||electroverse.com/api/z|
 ||api.vacationrenter.com/tracking/
 ||vacationrenter.com/cdl1/
 ||kissandfly.com/benu/
