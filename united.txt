@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.12.3
+! Version: 26.12.13.1
 
 !! Merged rules
 
@@ -9901,6 +9901,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||matomeantena.com^$ping
 ||electroverse.com/view/speed-insights/script.js
 ||electroverse.com/*/script.js
 ||electroverse.com/api/z|
@@ -25769,6 +25770,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||majikichi.com/js/tracking.js
 ||mangaraw.to/api/v1/view/
 ||masutabe.info/js/access.js
+||matomeantena.com^$ping
 ||mayla.jp/TRACKING/
 ||mbp-japan.com/js/pv.js
 ||measure.ameblo.jp^
