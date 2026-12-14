@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.14.1
+! Version: 26.12.14.2
 
 !! Merged rules
 
@@ -7563,6 +7563,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1)  { remove: true; }
 !+ NOT_OPTIMIZED
 /.well-known/private-click-measurement
 !
+/.bunny-shield/bd/bunnyprint.js^
 /fdn/bootstrap/|$script
 /wp-json/mc-jtt/v1/o|
 /api/viewcontent.php?
@@ -9901,6 +9902,10 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||nullpoantenna.com^$ping
+||s.boink.website/js/pa-
+||instabridge.com/i3ex/
+||nerdsheaven.de/api/hinweis|
 ||matomeantena.com^$ping
 ||electroverse.com/view/speed-insights/script.js
 ||electroverse.com/*/script.js
@@ -9944,7 +9949,6 @@ friday.kodansha.co.jp###main-contents > section[class$="_recommended"]
 ||tally.so/api/forms/*/events|
 ||static.newsbreak.com/business/tracking/nbpixel.js
 ||milffuck.fun/_s/v.js
-||pimpbunny.com/.bunny-shield/bd/bunnyprint.js
 ||streamvsmov.com/api/embed-hit|
 ||daophim.*/metrics/
 ||cdn.tmtarget.com/tracking/
@@ -29705,6 +29709,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||websdk.appsflyer.com^
 ||websdk.appsflyersdk.com^
 ||webservices.websitepros.com^
+||webstats.ghostbuster.ai^
 ||webstats.thaindian.com^
 ||websuccess-data.com/tracker.js
 ||webtrack.chd01.com^
