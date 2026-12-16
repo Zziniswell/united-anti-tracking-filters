@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.16.3
+! Version: 26.12.16.4
 
 !! Merged rules
 
@@ -30,6 +30,8 @@
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/249780
+@@||googletagmanager.com/gtm.js$domain=kentei.e-typing.ne.jp
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249720
 @@||order.papajohns.bg/js/modules/cookie_tracking/facebook_pixel_manager.js
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249280
@@ -23256,6 +23258,7 @@ omni.soundestlink.com$image
 ||rta2.metro.co.uk^
 ||rta2.newzit.com^
 ||rtds.progressive.com^
+||rudtrack.theepochtimes.com^
 ||rum.api.intuit.com^
 ||rum.battle.net^
 ||rum.cdnpure.com^
@@ -23517,6 +23520,7 @@ omni.soundestlink.com$image
 ||stubhub.com/a/icph
 ||stytch.com/sdk/v1/events
 ||suaurl.com/adblock/js/smarttag.js
+||subsapi.epoch.cloud/db/senddata
 ||substrate.office.com/search/api/v1/events
 ||sudokupad.app/api/event
 ||sumsub.com/api/tunnel/
@@ -34936,6 +34940,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||verticalscope.com^$third-party
 ||verticalsearchworks.com^$third-party
 ||vertster.com^$third-party
+||vettafi.com^$third-party
 ||video.oms.eu^$third-party
 ||videoamp.com^$third-party
 ||videos.oms.eu^$third-party
