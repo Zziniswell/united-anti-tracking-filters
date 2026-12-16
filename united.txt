@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.16.4
+! Version: 26.12.17.1
 
 !! Merged rules
 
@@ -8507,6 +8507,9 @@ dlsdk.appsflyer.com^
 !
 ! NOTE: Regular rules
 !
+||log.elementagames.com^
+||dp-collect.elementagames.com^
+||evt.red-conversion.com^
 ||classify-app-in.allawnos.com^
 ||logging.zozo.com^
 ||model-api.learnings.ai^
@@ -9906,6 +9909,9 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||static.cdn-cian.ru/frontend/frontend-sdk/analytics/ca.v*.js
+||api.cian.ru/browser-telemetry/v*/send-log/
+||api.chzzk.naver.com/service/live-status
 ||allkeyshop.com/analytics/
 ||moanatv.live/api/analytics-ingest|
 ||neuralanalog.com/ph/
@@ -21545,6 +21551,7 @@ _WebVitalsReporter_
 /tracking/email.php
 /trcksp.
 /us.list-manage.com^*?e=*&c2id=$image
+/us.list-manage.com^*?i=$image
 /use1-track.atlassian.com/*
 /wf/open?upn=$image
 /wizrocketmail.net/r?$image
@@ -27213,7 +27220,6 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||cdn.stamped.io/cdn/images/pixel.png
 ||cdn.statically.io/gh/opcdn/analytics/main/script.js
 ||cdn.super.com/remote-event-registry.json
-||cdn.tds.bid/bid.js
 ||cdn.tolt.io/tolt.js
 ||cdn.usefathom.com^
 ||cdn.visits.dqapis.com^
@@ -28784,6 +28790,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||px.marchex.io^
 ||px.mountain.com^
 ||px.owneriq.net^
+||px.tds.bid^
 ||pxchk.net/b/s
 ||pylon.micstatic.com^
 ||qcloud.com/report.go?
