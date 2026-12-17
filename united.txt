@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.18.1
+! Version: 26.12.18.2
 
 !! Merged rules
 
@@ -9919,6 +9919,7 @@ getmatch.ru#%#//scriptlet('set-local-storage-item', 'ca_landing_anon_id', '$remo
 ||api.cian.ru/browser-telemetry/v*/send-log/
 ||api.chzzk.naver.com/service/live-status
 ||allkeyshop.com/analytics/
+||tiger-algebra.com/papi/vitals
 ||elementagames.com/server/index.php/home/point$xmlhttprequest
 ||moanatv.live/api/analytics-ingest|
 ||neuralanalog.com/ph/
@@ -21591,6 +21592,7 @@ _track_pixel.gif?
 img.promio-connect.com$image
 omni.soundestlink.com$image
 
+/fpb.js$domain=3sumxl.com|an4lporn.com|analpornxl.com|analry.com|analrz.com|analxl.com|asianbabez.com|asianpornxl.com|asianrz.com|asianslutz.com|b1gtits.com|b4bz.com|babe4.com|babehump.com|babejizz.com|babepump.com|babexl.com|bigassz.com|bigbigtits.com|bigbumbabes.com|bigbumfun.com|bigbuttholes.com|bigbuttz.com|bigtitbitches.com|bigtitsxl.com|boinkz.com|bondageden.com|bondageluv.com|bondagenest.com|bondagetease.com|bondagevidz.com|cammadam.com|cum-porn.com|cuminstead.com|cumintime.com|cumzie.com|desiresxl.com|desiresxxx.com|dykehq.com|ebonyden.com|ebonypeek.com|ebonyplayz.com|ebtease.com|ebvids.com|extremehoes.com|extremewhores.com|f4pz.com|fapnfuck.com|fapvana.com|fetishz.com|fukxl.com|fuqster.com|fuqstick.com|fuxbee.com|fuxgrid.com|fuxhive.com|fuxstack.com|fuxxporn.com|gogoasians.com|hard3r.com|hardhoes.com|hardwhores.com|hornynest.com|hugedickz.com|hugewangs.com|humpzy.com|japflaps.com|jappornxl.com|japrz.com|jizzpov.com|kinktsy.com|lesfix.com|lesluxe.com|lesvids.com|lustles.com|m1lfs.com|matur3.com|maturekinkys.com|maturepussies.com|maturevices.com|maturexl.com|maturexy.com|milfxl.com|momxl.com|nudzilla.com|nudzr.com|p0rnd.com|p0rntv.com|p0rnvid.com|p0rnz.com|porndreamz.com|pornfant.com|pornmdd.com|porno-cum.com|pornvio.com|povpoof.com|povpow.com|povrz.com|povxl.com|pr1cks.com|public-porno.com|publicpubic.com|publicrz.com|publicxl.com|publixxx.com|pumpjap.com|pumpmilf.com|r4wd.com|s3xd.com|s3xdolls.com|sexpester.com|shagzy.com|slutr.com|smutbee.com|smutzo.com|sxey.ai|t1tz.com|thr33some.com|threesomery.com|threesomerz.com|threesomexl.com|thrupnies.com|tr4n.com|tub3d.com|tw1nk.com|v1dz.com|w1mp.com|w4nker.com|w4nkr.com|xesxy.com|xxjap.com|xxxxcum.com
 ||1024tera.com/api/analytics?
 ||123rf.com/apicore-index/traffic_log
 ||1rer.hummel.net^
@@ -28808,6 +28810,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||px-cdn.net^*/collector
 ||px-cloud.net/b/c/beacon
 ||px-cloud.net/b/s
+||px.f4pz.com^
 ||px.marchex.io^
 ||px.mountain.com^
 ||px.owneriq.net^
