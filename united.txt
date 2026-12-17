@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.17.2
+! Version: 26.12.17.3
 
 !! Merged rules
 
@@ -7567,6 +7567,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1)  { remove: true; }
 !+ NOT_OPTIMIZED
 /.well-known/private-click-measurement
 !
+/wp-content/pa-t.js^
 /.bunny-shield/bd/bunnyprint.js^
 /fdn/bootstrap/|$script
 /wp-json/mc-jtt/v1/o|
@@ -9909,6 +9910,8 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+getmatch.ru#%#//scriptlet('set-local-storage-item', 'ca_landing_anon_id', '$remove$')
+||getmatch.ru/api/analytics/
 ||static.cdn-cian.ru/frontend/frontend-sdk/analytics/ca.v*.js
 ||api.cian.ru/browser-telemetry/v*/send-log/
 ||api.chzzk.naver.com/service/live-status
