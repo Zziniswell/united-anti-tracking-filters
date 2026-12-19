@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.19.2
+! Version: 26.12.19.3
 
 !! Merged rules
 
@@ -16730,6 +16730,7 @@ dlsdk.appsflyersdk.com^
 ||*launches.appsflyersdk.com^
 ||*conversions.appsflyersdk.com^
 ||*register.appsflyersdk.com^
+-inapps.appsflyersdk.com^
 dlsdk.appsflyer.com^
 ||log*.boomplaymusic.com^
 ||log-*.isnssdk.com^
@@ -22153,6 +22154,7 @@ omni.soundestlink.com$image
 ||cxgpt1.goindigo.in/forward/v2/track
 ||cybernews.com/clientfpid/
 ||d.analyticsmania.com^
+||d.fredrin.com^
 ||d.skk.moe^
 ||d401.dollartree.com^
 ||d712.theinformation.com^
@@ -22647,6 +22649,7 @@ omni.soundestlink.com$image
 ||insideevs.com/analytics.js
 ||insights-mxp-cdn.coursecareers.com^
 ||insights.builderprofile.aws.dev^
+||insights.pickr.com.au^
 ||instagram.com/ajax/bz
 ||instagram.com/ajax/qm/?
 ||instructables.com/counter
@@ -23642,6 +23645,7 @@ omni.soundestlink.com$image
 ||target.nejm.org^
 ||targeting.washpost.nile.works^
 ||tc.geniusmonkey.com^
+||tc.prusa3d.com^
 ||tccd.douglas.
 ||td.airdroid.com^
 ||tealium-proxy.libertex.org^
@@ -27245,6 +27249,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||cdn.stamped.io/cdn/images/pixel.png
 ||cdn.statically.io/gh/opcdn/analytics/main/script.js
 ||cdn.super.com/remote-event-registry.json
+||cdn.thenewsbox.net/m/impression
 ||cdn.tolt.io/tolt.js
 ||cdn.usefathom.com^
 ||cdn.visits.dqapis.com^
@@ -33908,6 +33913,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||lucidel.com^$third-party
 ||luckyorange.com^$third-party
 ||luckyorange.net^$third-party
+||luigisbox.tech^$third-party
 ||lumatag.co.uk^$third-party
 ||luminate.com^$third-party
 ||lxtrack.com^$third-party
