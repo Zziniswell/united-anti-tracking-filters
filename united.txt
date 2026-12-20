@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.20.2
+! Version: 26.12.21.1
 
 !! Merged rules
 
@@ -21731,6 +21731,7 @@ omni.soundestlink.com$image
 ||analytics-proxy.springboard.com^
 ||analytics-server.arras.cx^
 ||analytics-tracking.meetup.com^
+||analytics-v2.eip.telegraph.co.uk^
 ||analytics-wcms.joins.net^
 ||analytics-zone-1.api.leadfamly.com^
 ||analytics.3c5.com^
@@ -21934,6 +21935,7 @@ omni.soundestlink.com$image
 ||blockworks.co/_vercel/insights/
 ||blue.nbc4i.com^
 ||bmoharris.com/www/assets/analytics/loader.js
+||bmwblog.com/1MvdRufwopDv.js
 ||boldin.com/rails/arrival
 ||bonprix.*/ajax/landmarks/
 ||bonprix.*/ajax/marketing-parameters/
@@ -22234,6 +22236,7 @@ omni.soundestlink.com$image
 ||domaintools.com/buffer.pgif?
 ||dominos.co.uk/qRgAwS/
 ||dotesports.com/sp.js
+||download.amd.com/js/analytics/analyticscore-min.js
 ||dp.shoprunner.com^
 ||dribbble.com/client_app/events
 ||dribbble.com/client_app/screenshot_boost_ad_events
