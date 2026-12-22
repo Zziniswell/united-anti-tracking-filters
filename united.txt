@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.22.2
+! Version: 26.12.22.3
 
 !! Merged rules
 
@@ -9915,6 +9915,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||hisarhospital.com/fdyr/
 ||analytics.twitter.com/measurement/personalization_id_sync
 ||kurocore.com/analytics.js
 ||tenbizt.com/w3v?
@@ -17656,6 +17657,7 @@ analytics-*.aasaam.com
 @@||bilder-a.akamaihd.net/ip/js/ipdvdc/ipdvdc.min.js$domain=n-tv.de|toggo.de|vip.de
 @@||businessclick.ch/index.js$domain=finanzen.ch
 @@||classic.comunio.de/clubImg.phtml/$image,~third-party
+@@||delivery.rocketcdn.me/wp-content/cache/min/1/wp-content/themes/gurus/elements/widgets/js/counter.js$script,domain=go-next.de
 @@||digitale-sammlungen.gwlb.de^*/pageview.js$script,domain=digitale-sammlungen.gwlb.de
 @@||dmp.theadex.com^*/adex.js$domain=kino.de
 @@||dynamicyield.com/scripts/*/dy-coll-nojq-min.js$domain=gigasport.at|gigasport.ch|gigasport.de
@@ -19277,6 +19279,7 @@ analytics-*.aasaam.com
 /gtm/gtm-
 /gtm4wp-$script
 /gtmDataLayer.js
+/gtmetrics/*
 /gtmTracking.js
 /gv-analytics/riveted.js
 /h.gif?
@@ -22899,6 +22902,7 @@ omni.soundestlink.com$image
 ||metrics.syf.com^
 ||metrics.ted.com^
 ||metrics.th.gl^
+||metrics.tresorit.com^
 ||metrics.vinted.lt^
 ||metricsishare.rediff.com^
 ||metro.co.uk/base/rta/
@@ -23969,6 +23973,7 @@ omni.soundestlink.com$image
 ||web.snapchat.com/web-analytics-v2/web/events
 ||web.whatsapp.com/wam
 ||webapi.3cx.com^
+||webapi.tresorit.com/v1/weblogformdata/
 ||webbff.eu.4game.com/api/exporter/events
 ||webd-assets.cdn4dd.com/s.js$domain=doordash.com
 ||weblog.flyasiana.com^
