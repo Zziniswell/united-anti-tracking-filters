@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.24.1
+! Version: 26.12.24.2
 
 !! Merged rules
 
@@ -9927,6 +9927,9 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ||ibaotv.com/xhs/c.js^
 ||cdn.diginetica.net/fingerprint/
+||api.alphasquare.co.kr/alphaquest/v1/alphaquests/visits|
+||api.alphasquare.co.kr/insight/v1/posts/increase-view-count|
+||api.alphasquare.co.kr/unleash/proxy/client/metrics|
 ||incogni.com/fpomup/
 ||wikily.gg/*/api/event
 ||hisarhospital.com/fdyr/
@@ -17949,11 +17952,16 @@ analytics-*.aasaam.com
 !---------- Korean ----------
 !
 @@||naver.net/wcslog.js$domain=fragpunk.com|m.tv.naver.com
+@@||pc.wooricard.com/dcpc/js/cmn/nlogger.js$~third-party
 @@||ssl.pstatic.net/sstatic/sdyn.js$script,domain=search.naver.com
 !
 !---------- Latvian ----------
 !
 @@||gemius.pl/gplayer.js$script,third-party
+!
+!---------- Croatian --------
+!
+@@||eportal.pmf.uns.ac.rs/app/js/modules/piwik.js$script,domain=uns.ac.rs
 !
 !---------- Macedonian ----------
 !
@@ -31120,6 +31128,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||cdn.datamanager.co.kr/0/tcsdm.js
 ||cdn.onetag.co.kr/0/tcs.js
 ||cm-exchange.toast.com^
+||collect.daangn.com^
 ||dadispapi.gmarket.co.kr^
 ||dco.coupang.com^
 ||dtr-onsite-feed.datarize.ai^
