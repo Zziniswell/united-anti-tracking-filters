@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.23.2
+! Version: 26.12.23.3
 
 !! Merged rules
 
@@ -16128,6 +16128,11 @@ dreamprogs.net##td[width="88"][height="31"]
 ||google.com/log?$redirect=nooptext
 ||yandex.ru/clck/click|
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250393 - HTTP 500 code by AdGuard CoreLib causes redirection issues
+!#if (adguard_app_windows || adguard_app_mac || adguard_app_android || adguard_app_cli)
+*$redirect-rule=nooptext,xmlhttprequest,domain=shokz.co.kr
+!#endif
+!
 ! https://github.com/AdguardTeam/AdguardFilters/issues/246720
 !#if (!adguard_app_ios && !adguard_ext_android_cb && !adguard_ext_safari)
 ||zeelool.com/*-metrics/
@@ -31152,6 +31157,8 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ! Polish
 ||analytics.ceneo.pl^
 ||analytics.greensender.pl^$third-party
+||app.refericon.pl/api/campaigns/*/event
+||app.refericon.pl/api/campaigns/*/visit
 ||ar1.aza.io^
 ||ave-caesar-mas.modivo.io^
 ||cafenews.pl/mpl/static/static.js?
@@ -32230,7 +32237,6 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||ngacm.com^$third-party
 ||ngastatic.com^$third-party
 ||nsaudience.pl^$third-party
-||refericon.pl^$third-party
 ||rejestr.org^$third-party
 ||sare25.com^$third-party
 ||stat.4u.pl^$third-party
