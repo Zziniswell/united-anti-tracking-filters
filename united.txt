@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.24.2
+! Version: 26.12.24.3
 
 !! Merged rules
 
@@ -30,6 +30,8 @@
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250502
+@@||st-*.dynamicyield.com/st/$domain=platekompaniet.no
 ! https://x.com/etsujiro/status/2133302847160897602
 @@||unagi.amazon.*/events/com.amazon.csm.csa.prod$~third-party
 ! https://github.com/AdguardTeam/AdguardFilters/issues/249780
@@ -9925,6 +9927,12 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||console.api.aws/telemetry/
+||console.aws.a2z.com/telemetry/
+||classicrank.com/api/hi?
+||classicrank.com/assets/cr-analytics.js^
+||assets.voyado.com/jsfiles/analytics_*.min.js
+||blog.hatena.ne.jp/api/log?
 ||ibaotv.com/xhs/c.js^
 ||cdn.diginetica.net/fingerprint/
 ||api.alphasquare.co.kr/alphaquest/v1/alphaquests/visits|
@@ -18394,6 +18402,7 @@ analytics-*.aasaam.com
 /analytics/click?
 /analytics/collect?
 /analytics/comscore.js
+/analytics/data-collector.
 /analytics/dist/analytics.min.js
 /analytics/embed/*
 /analytics/event$domain=~app.diagrams.net
@@ -26830,6 +26839,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||analytics.favcy.com^
 ||analytics.firespring.com^
 ||analytics.foresee.com^
+||analytics.formassembly.com^
 ||analytics.formstack.com^
 ||analytics.genial.ly^
 ||analytics.getlimy.ai^
@@ -29191,6 +29201,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||static.parsely.com^$third-party
 ||static.rebelboost.com/tracking/
 ||static.shopmy.us/Affiliates/sms_aff_clicktrack.js
+||static.slatecdn.net/mixpanel/
 ||staticmoly.me/metric.php
 ||statistics.tattermedia.com^
 ||statistics.wibiya.com^
@@ -33944,6 +33955,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||loginfra.com^$third-party
 ||logmatic.io^$third-party
 ||lognormal.net^$third-party
+||logr-in.com^$third-party
 ||logr-ingest.com^$third-party
 ||logrocket.com^$third-party
 ||logrocket.io^$third-party
