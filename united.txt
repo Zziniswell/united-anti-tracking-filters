@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.26.2
+! Version: 26.12.27.1
 
 !! Merged rules
 
@@ -9933,6 +9933,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||nasubi-no-oniwa.com/daitai/measure.js
 ||sourceforge.net/software/visit?
 ||gtahub.st/_r/api/track|
 ||api.atomicmail.io/v*/users/analytics/
@@ -22695,6 +22696,8 @@ omni.soundestlink.com$image
 ||impressions.svc.abillion.com^
 ||improve.tempest.com^
 ||in.brilliant.org^
+||incogni.com/api/web-vitals
+||incogni.com/fpomup/
 ||indeed.com/cmp/_rpc/dwell-log?
 ||indeed.com/cmp/_rpc/flog
 ||indeed.com/cmp/_rpc/logentry
@@ -25948,6 +25951,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||muragon.com/js/normal/gtag-event.js
 ||mwed.jp/assets/packs/js/measurements/
 ||mxmkitchen.com/in/pcl/track.php
+||nasubi-no-oniwa.com/daitai/measure.js
 ||netkeiba.com/img.dir//ndtracker/
 ||next.rikunabi.com/api/logRecommendRealtimeI2AV2
 ||nhk.or.jp/mpulse/boomerang/
