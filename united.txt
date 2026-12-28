@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.28.2
+! Version: 26.12.28.3
 
 !! Merged rules
 
@@ -30,6 +30,8 @@
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250758
+@@||cdn.shopify.com/oxygen-v*/assets/clarity-*.js$domain=fincutmen.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250596
 geiriadur.ac.uk#%#//scriptlet('set-constant', 'get_fingerprint', 'noopFunc')
 geiriadur.ac.uk#%#//scriptlet('trusted-set-constant', 'fingerprint', '{"md5hash":"00000000000000000000000000000000"}')
@@ -9933,6 +9935,8 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||fincutmen.com/monitoring|
+||trueprivacy.io/cdn-cgi/trace
 ||nasubi-no-oniwa.com/daitai/measure.js
 ||sourceforge.net/software/visit?
 ||gtahub.st/_r/api/track|
@@ -10093,7 +10097,6 @@ school.yangcongxueyuan.com#%#//scriptlet('set-constant', 'OnionWebMonitor.run', 
 ||api.community.fox.com/*/metrics
 ||api.community.fox.com/*/analytics/events
 ||loki-ingest.fox.com/loki/api/v1/push
-||components2.corriereobjects.it/rcs_tag-manager/v*/index.min.js
 ||krepsinis.net/gtgmetrics/
 ||liderlamp.pl/mx7v2/
 woman.mynavi.jp#%#//scriptlet('remove-node-text', 'script', 'am_FPID')
@@ -16163,6 +16166,13 @@ dreamprogs.net##td[width="88"][height="31"]
 ||ztat.net/*/webtrekk.min.js^
 ||google.com/log?$redirect=nooptext
 ||yandex.ru/clck/click|
+!
+! https://github.com/AdguardTeam/AdguardFilters/issues/250726
+!#if (!adguard_app_ios && !adguard_ext_android_cb && !adguard_ext_safari)
+||components2.corriereobjects.it/rcs_tag-manager/v*/index.min.js
+corriere.it#%#//scriptlet('set-constant', 'trackSocials', 'noopFunc')
+corriere.it#%#//scriptlet('set-constant', 'trackCustomEvent', 'noopFunc')
+!#endif
 !
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250393 - HTTP 500 code by AdGuard CoreLib causes redirection issues
 !#if (adguard_app_windows || adguard_app_mac || adguard_app_android || adguard_app_cli)
@@ -31151,6 +31161,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||t.seesaa.net^
 ||tag.cribnotes.jp^
 ||tag.eisa.mercari.com^
+||tag.flvcdn.net/ltag.js
 ||tag.flvcdn.net/lytag.js
 ||targeting.focas.jp^
 ||tetori-colorme.com/share/js/tracking.js
