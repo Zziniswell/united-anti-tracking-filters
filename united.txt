@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.28.3
+! Version: 26.12.29.1
 
 !! Merged rules
 
@@ -30,6 +30,8 @@
 !@@||mc.yandex.ru/metrika/watch.js$domain=
 !
 !
+! https://github.com/AdguardTeam/AdguardFilters/issues/250787
+@@||googletagmanager.com/gtm.js$domain=heraldo.es
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250758
 @@||cdn.shopify.com/oxygen-v*/assets/clarity-*.js$domain=fincutmen.com
 ! https://github.com/AdguardTeam/AdguardFilters/issues/250596
@@ -9066,7 +9068,6 @@ d4?appid*type*
 ||analysis.vesync.com^
 ||insights.zennioptical.com^
 ||proxy.telemetry.us-ashburn-1.oci.oraclecloud.com^
-||admob-app-id-*.firebaseio.com^
 ||stats.rustore.ru^
 ||vk-analytics.ru^
 ||tracking.iwhop.cn^
@@ -9935,6 +9936,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||pixhost.cc/*/|$script
 ||fincutmen.com/monitoring|
 ||trueprivacy.io/cdn-cgi/trace
 ||nasubi-no-oniwa.com/daitai/measure.js
