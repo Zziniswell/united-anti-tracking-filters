@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 26.12.31.3
+! Version: 27.01.01.1
 
 !! Merged rules
 
@@ -9940,6 +9940,7 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
+||api.agrd-tm.com/api/v*/event|
 ||matele.be/custom/jwevent/
 ||website-editor.net/performance/
 ||website-editor.net/feature/metrics
@@ -10831,6 +10832,7 @@ play.xumo.com#%#//scriptlet('set-local-storage-item', '_xumo_ifaId', '$remove$')
 ||civitai.*/api/page-view
 ||civitai.*/api/trpc/track.addView
 ||matome.xvps.jp/beacon
+||s-cdn.anthropic.com/js/s-*.js
 ||s-cdn.anthropic.com/s.js
 ||avito.ru/clickstream/events/
 ||mon.avito.ru^
@@ -26003,6 +26005,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||nikkei.com/.resources/tracking/
 ||nkis.nikkei.com/imp?
 ||note.com/api/v3/trackings/
+||nullpoantenna.com^$ping
 ||nvapi.nicovideo.jp/v1/bandit-machine/
 ||odsyms15.com/impression?
 ||oita-press.co.jp/js2020/analytics.js
