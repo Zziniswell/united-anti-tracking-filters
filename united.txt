@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 27.01.02.3
+! Version: 27.01.03.1
 
 !! Merged rules
 
@@ -7587,6 +7587,7 @@ biteki.com#$?#.slick-slide > div[id] + script:upward(1)  { remove: true; }
 !+ NOT_OPTIMIZED
 /.well-known/private-click-measurement
 !
+.gif?bk=*&fvch=
 /wp-content/pa-t.js^
 /.bunny-shield/bd/bunnyprint.js^
 /fdn/bootstrap/|$script
@@ -9940,7 +9941,6 @@ naver.com#%#//scriptlet('trusted-json-set', 'JSON.stringify', '$.env.br_sr', '38
 !
 ! NOTE: Specific rules
 !
-||api.agrd-tm.com/api/v*/event|
 ||matele.be/custom/jwevent/
 ||website-editor.net/performance/
 ||website-editor.net/feature/metrics
@@ -18186,6 +18186,7 @@ analytics-*.aasaam.com
 .EventTracking.
 .file-downloads.outbound-links.js
 .gatracking.js
+.gif?bk=*&fvch=
 .gif?Log=
 .gif?puid=
 .hash.outbound-links.js
@@ -21962,6 +21963,7 @@ omni.soundestlink.com$image
 ||assets.aliexpress-media.com/g/AWSC/*/fireyejs.js$script,domain=aliexpress.com|aliexpress.us
 ||assets.aliexpress-media.com/g/awsc/webumid/
 ||assets.engoo-static.com/tracking.js
+||assets.experticity.com^
 ||assets.prod.abebookscdn.com/cdn/com/scripts/abepixel-$domain=abebooks.com
 ||assets.s-bol.com/AppMeasurement-
 ||astrologyanswers.com/gtmmetrics/
@@ -22104,6 +22106,7 @@ omni.soundestlink.com$image
 ||cdn.jsdelivr.net/gh/bmhtech07/adTorch/js/collect.min.js$script,domain=propanefitness.com
 ||cdn.jsdelivr.net/npm/@adshield/
 ||cdn.reverso.net/rumjs/
+||cdn2.pantheon.io^
 ||cdp.howtotrade.com^
 ||cdp.vercel.com/rs/
 ||centerblog.net/stats.js
@@ -23424,6 +23427,7 @@ omni.soundestlink.com$image
 ||s.gofile.io^
 ||s.infogram.com^
 ||s.joinhoney.com/evs
+||s.mozzartbet.com^
 ||s.pdfroom.com/api/event
 ||s.sintra.ai^
 ||s.smallpdf.com/static/track-js-
@@ -23437,6 +23441,7 @@ omni.soundestlink.com$image
 ||samsung.com/us/web/internal/logger
 ||sandiegouniontribune.com/script.js
 ||sapi.tremendous.com^
+||sbc.digitalocean.com^
 ||sbsun.com/script.js
 ||scholar.google.com^$ping
 ||sciencechannel.com/events/
@@ -25925,6 +25930,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||counter.asobeans.jp^
 ||crank-in.net/assets/common/js/sendpv.js
 ||crosset.onward.co.jp/ajax/getExternalServiceWebTrackingTags
+||crossplus.jp/Scripts/tracker.js
 ||ctr.po-kaki-to.com^
 ||d-log.asahi.co.jp^
 ||d-log.tv-asahi.co.jp^
@@ -27211,6 +27217,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||azurewebsites.net/Pixel?
 ||azurewebsites.net/TrackView/
 ||azurewebsites.net^*/telemetry.js
+||b-0.hexagon-cdn.com^
 ||b.bedop.com^
 ||b5media.com/bbpixel.php
 ||b7tp47v2nb3x-a.akamaihd.net^
@@ -31059,6 +31066,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||analytics.spearly.com^
 ||api.all-internet.jp^$third-party
 ||api.heikeji.me/api/logs/check
+||api.mattrz-cx.com/service_api/v1/page_views
 ||api.popin.cc/conversion2.js
 ||api.quantumgraph.com/web/cm/
 ||app.tag-plus.com/ja/api/v1/unison_planet/heat_map
