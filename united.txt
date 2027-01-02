@@ -6,7 +6,7 @@
 ! Title: AdGuard Tracking Protection filter + EasyPrivacy
 ! Description: DNS 필터링으로 커버할 수 있는 퍼스트 파티 도메인 URL 전체 차단 규칙과 CNAME 차단 규칙을 제외했습니다.
 ! Expires: 8 hours
-! Version: 27.01.02.2
+! Version: 27.01.02.3
 
 !! Merged rules
 
@@ -22865,6 +22865,7 @@ omni.soundestlink.com$image
 ||lg.com/m5vgrhz/
 ||lg.com/t54xgrj/
 ||lgforbes.akamaized.net/rtblog.php?
+||libertycity.net/js/2fa/fp.min.js
 ||libhunt.com/api/ahoy/event
 ||librato-collector.genius.com^
 ||lightstep.medium.systems^*/reports
@@ -25252,6 +25253,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||sncf-connect.com/bff/api/v1/t/events
 ||sofoot.com/home/stats
 ||space-blogs.net/include/counter/
+||sst.gocar.be^
 ||sstm.sport2000.fr^
 ||sta.wawacity.
 ||sta.zone-telechargement.
@@ -28795,6 +28797,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||paypalobjects.com^*/pixel.gif
 ||pbd.yahoo.com/data/analytics
 ||pbjs-stream.bydata.com^
+||pbjs.mobkoi.com/pixeliframe?
 ||pbs.yahoo.com/setuid
 ||pc161021.com/scripts/noui/eventlogger.js
 ||pc161021.com/scripts/noui/StatProvider.js
@@ -28934,6 +28937,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||prod.empathy.co/public/visit
 ||prod.ew.srp.navigacloud.com^
 ||prod.fennec.atp.fox^
+||prod.pyxis.atp.fox^
 ||prod.tahoe-analytics.publishers.advertising.a2z.com^
 ||propps.com/v1/referrer/
 ||propsid.b-cdn.net^
@@ -29388,6 +29392,7 @@ $csp=child-src 'none'; frame-src *; worker-src 'none',domain=thepiratebay.org|vi
 ||storage.syncmedia.io/libs/sm_capture_
 ||stormgate.production.raptive.com^
 ||stream-log.dditscdn.com^
+||stream.sociofyme.com^
 ||streamads.com/view?
 ||streamate.icfcdn.com/dist/getPerformanceMetrics.$script
 ||streamoptim.com/log.js
